@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Xcode: personal settings
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode: build output
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# Swift Package Manager
+.build/
+Packages/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+.swiftpm/xcode/xcuserdata/
+
+# Secrets (never commit)
+.env
+*.p8
+*.p12
+*.mobileprovision
+GoogleService-Info.plist
